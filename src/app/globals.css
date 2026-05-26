@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+:root {
+  /* Default Tensure Theme (Professional Slate & Slate-Blue) */
+  --background: 20 20% 5%;
+  /* Dark Charcoal Charcoal */
+  --foreground: 20 30% 96%;
+  --primary: 38 92% 50%;
+  /* Amber Gold */
+  --primary-hover: 38 92% 60%;
+  --accent: 10 90% 50%;
+  /* Fire Red-Orange */
+  --accent-rgb: 239, 68, 68;
+  --grid-color: rgba(245, 158, 11, 0.08);
+  --glow-color: rgba(245, 158, 11, 0.15);
+  --card-bg: rgba(18, 12, 10, 0.75);
+  --card-border: rgba(245, 158, 11, 0.12);
+  --muted: 20 15% 65%;
+  --theme-indicator: #f59e0b;
+}
+
+/* Explicit theme class configurations */
+.theme-tensure {
+  --background: 222 47% 11%;
+  --foreground: 210 40% 98%;
+  --primary: 217 91% 60%;
+  --primary-hover: 217 91% 70%;
+  --accent: 180 100% 45%;
+  --accent-rgb: 0, 242, 254;
+  --grid-color: rgba(99, 102, 241, 0.07);
+  --glow-color: rgba(99, 102, 241, 0.15);
+  --card-bg: rgba(15, 23, 42, 0.65);
+  --card-border: rgba(99, 102, 241, 0.12);
+  --muted: 215 20.2% 65.1%;
+  --theme-indicator: #3b82f6;
+}
+
+.theme-cyberpunk {
+  --background: 280 50% 4%;
+  /* Midnight Pitch Black */
+  --foreground: 280 40% 98%;
+  --primary: 320 100% 60%;
+  /* Neon Pink */
+  --primary-hover: 320 100% 70%;
+  --accent: 180 100% 50%;
+  /* Cyber Neon Cyan */
+  --accent-rgb: 0, 255, 255;
+  --grid-color: rgba(236, 72, 153, 0.08);
+  --glow-color: rgba(236, 72, 153, 0.15);
+  --card-bg: rgba(10, 4, 18, 0.7);
+  --card-border: rgba(236, 72, 153, 0.15);
+  --muted: 280 15% 65%;
+  --theme-indicator: #ec4899;
+}
+
+.theme-emerald {
+  --background: 160 40% 4%;
+  /* Deep Forest */
+  --foreground: 160 20% 96%;
+  --primary: 142 70% 45%;
+  /* Emerald Green */
+  --primary-hover: 142 70% 55%;
+  --accent: 45 90% 60%;
+  /* Pale Gold */
+  --accent-rgb: 245, 158, 11;
+  --grid-color: rgba(16, 185, 129, 0.07);
+  --glow-color: rgba(16, 185, 129, 0.15);
+  --card-bg: rgba(5, 15, 10, 0.7);
+  --card-border: rgba(16, 185, 129, 0.12);
+  --muted: 160 10% 65%;
+  --theme-indicator: #10b981;
+}
+
+.theme-sunset {
+  --background: 20 20% 5%;
+  /* Dark Charcoal Charcoal */
+  --foreground: 20 30% 96%;
+  --primary: 38 92% 50%;
+  /* Amber Gold */
+  --primary-hover: 38 92% 60%;
+  --accent: 10 90% 50%;
+  /* Fire Red-Orange */
+  --accent-rgb: 239, 68, 68;
+  --grid-color: rgba(245, 158, 11, 0.08);
+  --glow-color: rgba(245, 158, 11, 0.15);
+  --card-bg: rgba(18, 12, 10, 0.75);
+  --card-border: rgba(245, 158, 11, 0.12);
+  --muted: 20 15% 65%;
+  --theme-indicator: #f59e0b;
+}
+
+.theme-velvet {
+  --background: 250 40% 5%;
+  /* Midnight Indigo */
+  --foreground: 250 30% 96%;
+  --primary: 263 90% 55%;
+  /* Royal Violet */
+  --primary-hover: 263 90% 65%;
+  --accent: 230 100% 65%;
+  /* Indigo Spark */
+  --accent-rgb: 99, 102, 241;
+  --grid-color: rgba(139, 92, 246, 0.08);
+  --glow-color: rgba(139, 92, 246, 0.15);
+  --card-bg: rgba(12, 10, 22, 0.7);
+  --card-border: rgba(139, 92, 246, 0.12);
+  --muted: 250 15% 65%;
+  --theme-indicator: #8b5cf6;
+}
+
+@theme {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-hover: hsl(var(--primary-hover));
+  --color-accent: hsl(var(--accent));
+  --color-muted: hsl(var(--muted));
+  --color-card-bg: var(--card-bg);
+  --color-card-border: var(--card-border);
+  --color-grid: var(--grid-color);
+  --color-glow: var(--glow-color);
+  --font-sans: var(--font-outfit), sans-serif;
+  --font-mono: var(--font-mono), monospace;
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: 'Outfit', sans-serif;
+  transition: background-color 0.5s ease, color 0.5s ease;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--card-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary));
+}
